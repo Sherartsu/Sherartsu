@@ -7,22 +7,69 @@ Building modern, scalable and maintainable web applications.
 ## Coding Activity
 
 <!--START_SECTION:waka-->
+![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
-```txt
-Total Time: 704 hrs 44 mins
+**I'm a Night 🦉** 
 
-JavaScript    412 hrs 16 mins       ██████████████▓░░░░░░░░░░   58.15 %
-TypeScript    157 hrs 28 mins       █████▓░░░░░░░░░░░░░░░░░░░   22.21 %
-CSS           61 hrs 56 mins        ██▒░░░░░░░░░░░░░░░░░░░░░░   08.74 %
-HTML          48 hrs 13 mins        █▓░░░░░░░░░░░░░░░░░░░░░░░   06.80 %
-Bash          7 hrs 55 mins         ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.12 %
-JSON          6 hrs 34 mins         ▒░░░░░░░░░░░░░░░░░░░░░░░░   00.93 %
-Other         4 hrs 18 mins         ░░░░░░░░░░░░░░░░░░░░░░░░░   00.61 %
-YAML          2 hrs 23 mins         ░░░░░░░░░░░░░░░░░░░░░░░░░   00.34 %
-Java          2 hrs 7 mins          ░░░░░░░░░░░░░░░░░░░░░░░░░   00.30 %
-Markdown      1 hr 20 mins          ░░░░░░░░░░░░░░░░░░░░░░░░░   00.19 %
+```text
+🌞 Morning                1068 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.17 % 
+🌆 Daytime                2077 commits        ██████░░░░░░░░░░░░░░░░░░░   25.61 % 
+🌃 Evening                4583 commits        ██████████████░░░░░░░░░░░   56.50 % 
+🌙 Night                  383 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   04.72 % 
 ```
 
+
+📊 **This Week I Spent My Time On** 
+
+```text
+💬 Programming Languages: 
+HTML                     31 mins             ██████████████░░░░░░░░░░░   54.10 % 
+TypeScript               23 mins             ██████████░░░░░░░░░░░░░░░   40.71 % 
+Other                    2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.62 % 
+JSON                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.39 % 
+Bash                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.15 % 
+```
+
+🤖 **AI Coding This Week** 
+
+```text
+⏱ AI Coding Time: 24 mins (41.52%)
+
+✍️ 175 lines written by AI, 7 lines written by hand (96.15% AI-written)
+
+🔤 61,183 Input Tokens, 11,083 Output Tokens
+
+💵 $0.67 Estimated AI Cost This Week
+
+🧠 5 AI Sessions, 20 AI Prompts
+
+GPT                      177 lines           █████████████████████████   100.00 % 
+
+🔎 AI Coding Insights:
+🤖 AI-Driven — 96.15% of written lines came from AI
+📚 Verbose Prompter — average 4,424 characters per prompt
+🔁 Iterative Prompter — average 4 prompts per session
+🚀 High AI Trust — 4.84% of changed lines were hand-edited
+```
+
+**I Mostly Code in JavaScript** 
+
+```text
+JavaScript               23 repos            ██████████░░░░░░░░░░░░░░░   41.07 % 
+TypeScript               12 repos            █████░░░░░░░░░░░░░░░░░░░░   21.43 % 
+Java                     9 repos             ████░░░░░░░░░░░░░░░░░░░░░   16.07 % 
+HTML                     6 repos             ███░░░░░░░░░░░░░░░░░░░░░░   10.71 % 
+CSS                      1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.79 % 
+```
+
+
+
+**Timeline**
+
+![Lines of Code chart](https://raw.githubusercontent.com/Sherartsu/Sherartsu/main/assets/bar_graph.png)
+
+
+ Last Updated on 22/12/2026 19:44:09 UTC
 <!--END_SECTION:waka-->
 
 ---
