@@ -9,18 +9,18 @@ Building modern, scalable and maintainable web applications.
 <!--START_SECTION:waka-->
 
 ```txt
-Total Time: 737 hrs 28 mins
+Total Time: 743 hrs 48 mins
 
-JavaScript    414 hrs 5 mins        ██████████████░░░░░░░░░░░   55.72 %
-TypeScript    183 hrs 27 mins       ██████▒░░░░░░░░░░░░░░░░░░   24.69 %
-CSS           62 hrs 37 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.43 %
-HTML          48 hrs 58 mins        █▓░░░░░░░░░░░░░░░░░░░░░░░   06.59 %
-Bash          8 hrs 23 mins         ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.13 %
-JSON          7 hrs 19 mins         ▒░░░░░░░░░░░░░░░░░░░░░░░░   00.98 %
-Other         5 hrs 38 mins         ▒░░░░░░░░░░░░░░░░░░░░░░░░   00.76 %
+JavaScript    414 hrs 5 mins        █████████████▓░░░░░░░░░░░   55.25 %
+TypeScript    188 hrs 39 mins       ██████▒░░░░░░░░░░░░░░░░░░   25.17 %
+CSS           62 hrs 37 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.36 %
+HTML          48 hrs 58 mins        █▓░░░░░░░░░░░░░░░░░░░░░░░   06.54 %
+Bash          8 hrs 24 mins         ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.12 %
+JSON          7 hrs 24 mins         ▒░░░░░░░░░░░░░░░░░░░░░░░░   00.99 %
+Other         5 hrs 38 mins         ▒░░░░░░░░░░░░░░░░░░░░░░░░   00.75 %
+Prisma        2 hrs 58 mins         ░░░░░░░░░░░░░░░░░░░░░░░░░   00.40 %
 YAML          2 hrs 40 mins         ░░░░░░░░░░░░░░░░░░░░░░░░░   00.36 %
-Java          2 hrs 7 mins          ░░░░░░░░░░░░░░░░░░░░░░░░░   00.29 %
-Prisma        1 hr 58 mins          ░░░░░░░░░░░░░░░░░░░░░░░░░   00.27 %
+Java          2 hrs 7 mins          ░░░░░░░░░░░░░░░░░░░░░░░░░   00.28 %
 ```
 
 <!--END_SECTION:waka-->
